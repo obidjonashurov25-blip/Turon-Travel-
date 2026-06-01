@@ -1,0 +1,6 @@
+{
+  "name": "Turon Travel",
+  "description": "Markaziy Osiyodagi oilaviy va korporativ sayohatlar agentligi. Aqlli sharqona dizayn va AI sayohat maslahatchisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
